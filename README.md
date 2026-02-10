@@ -134,3 +134,11 @@ Each AI response displays:
 - **Prefill** — Time for the first decoder pass processing the full prompt (ms)
 - **Generate** — Time for autoregressive token generation (ms)
 - **Speed** — ms/token and tokens/s
+
+
+## Demo Video
+
+https://github.com/user-attachments/assets/35f3f76b-c094-40f7-a459-70fc26c83915
+
+
+
