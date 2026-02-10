@@ -21,7 +21,7 @@ smolvlm_web
 
 - Python 3.13+
 - NXP i.MX95 board with Neutron NPU (or x86/ARM64 for CPU-only mode)
-- Tested device: ADLINK LEC-IMX95
+- Tested devices: NXP IMX95 19x19 EVK, ADLINK LEC-IMX95 SOM
 - Tested OS: Yocto 5.2 with kernel 6.12.34
 
 
