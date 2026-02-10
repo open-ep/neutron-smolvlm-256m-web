@@ -62,6 +62,7 @@ The web app (`smolvlm_web/`) can be placed anywhere. For example:
 
 ```bash
 cp -r smolvlm_web /root/smolvlm_web
+cp -r /root/smolvlm_web/smolvlm_app.py /tmp/SmolVLM-256M-Instruct/
 ```
 
 ### 3. Start the server
